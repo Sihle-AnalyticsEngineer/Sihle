@@ -12,7 +12,6 @@ I believe technology is only valuable when it solves a meaningful problem. My ap
 My work sits at the intersection of Data Engineering, Analytics and Business Intelligence. I enjoy building data pipelines, developing ETL/ELT workflows, transforming raw data into reliable datasets, and creating analytical solutions that support better decision-making.
 
 Currently sharpening my Data Engineering skills, with a focus on Microsoft Fabric, Medallion Architecture, PySpark and scalable data workflows.
-
 ---
 
 ## What I Work With
